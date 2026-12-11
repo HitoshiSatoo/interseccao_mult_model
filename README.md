@@ -1,1 +1,0 @@
-# interseccao_mult_model_1
