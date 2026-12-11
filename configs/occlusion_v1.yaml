@@ -1,0 +1,6 @@
+version: occlusion_v1
+overlap_config: configs/overlap_v1.yaml   # limiar, divisao, bootstrap e pasta do Overleaf
+n_random: 5                 # posicoes aleatorias por imagem para o controle
+seed: 42
+batch_size: 64
+output_dir: outputs/occlusion_v1

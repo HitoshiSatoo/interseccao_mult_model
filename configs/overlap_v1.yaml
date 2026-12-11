@@ -1,0 +1,11 @@
+version: overlap_v1
+gradcam_config: configs/gradcam_v1.yaml
+split: test                  # cada imagem aparece no teste de exatamente uma rodada
+tau_main: 0.6                # valor da analise original, fixado antes desta
+taus: [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]   # analise de sensibilidade (nao escolhe tau)
+n_boot: 10000
+seed: 42
+alpha: 0.05
+dpi: 300
+output_dir: outputs/overlap_v1
+latex_dir: outputs/overleaf

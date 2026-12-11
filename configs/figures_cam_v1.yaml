@@ -1,0 +1,8 @@
+version: figures_cam_v2
+overlap_config: configs/overlap_v1.yaml
+image_weight: 0.6            # peso da imagem na sobreposicao (igual ao notebook original)
+hist_bins: 50
+view_elev: 45                # inclinacao do relevo 3D
+view_azim: -75                # quase de frente: esquerda e direita como na imagem
+dpi: 300
+figures_subdir: figuras/gradcam

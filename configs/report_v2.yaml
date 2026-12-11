@@ -1,0 +1,5 @@
+version: report_v2
+split_config: configs/split_v2.yaml
+original_split: {train_frac: 0.7, val_frac: 0.15, seed: 42}
+dpi: 300
+output_dir: outputs/report_v2

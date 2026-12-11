@@ -1,0 +1,6 @@
+version: figures_v1
+eval_dir: outputs/eval_v1
+report_dir: outputs/report_v1
+models: [resnet18, vgg16, densenet121, efficientnet_b0]
+dpi: 300
+output_dir: outputs/overleaf

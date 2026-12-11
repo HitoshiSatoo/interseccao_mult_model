@@ -1,0 +1,5 @@
+version: train_v1
+models: [resnet18, vgg16, densenet121, efficientnet_b0]
+lr: 0.0001          # mesmo do notebook original (Adam)
+max_epochs: 10      # mesmo do notebook original
+seed: 42

@@ -1,0 +1,7 @@
+version: split_v1
+n_folds: 5
+seed: 42
+tissue: lung
+images_root: data/kagglehub/datasets/andrewmvd/lung-and-colon-cancer-histopathological-images/versions/1/lung_colon_image_set/lung_image_sets
+groups_csv: external/LC25000-clean/kaggle/lc25000_image_groups.csv
+output_csv: outputs/folders_split_v1.csv

@@ -1,0 +1,7 @@
+version: merge_v1
+audit_config: configs/audit_v1.yaml   # SIFT, limiar e pares ja encontrados
+input_split_config: configs/split_v1.yaml
+output_split_config: configs/split_v2.yaml
+top_k: 10                             # vizinhos de OUTRO grupo conferidos por imagem
+n_examples: 8                         # pares aceitos mais fracos, para conferir
+output_dir: outputs/merge_v1

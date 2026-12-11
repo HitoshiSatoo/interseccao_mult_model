@@ -1,0 +1,12 @@
+version: gradcam_v1
+train_config: configs/train_v3.yaml
+layers:                      # mesmas camadas dos notebooks originais
+  resnet18: layer4.1         # layer4[-1]
+  vgg16: features.30         # features[-1]
+  densenet121: features.norm5
+  efficientnet_b0: features.8   # features[-1]
+splits: [val, test]          # validacao serve para escolher o limiar
+batch_size: 64
+tau_check: 0.6               # usado so na figura de conferencia
+max_pred_mismatch: 0.001     # diferenca tolerada em relacao as predicoes do treino
+output_dir: outputs/gradcam_v1

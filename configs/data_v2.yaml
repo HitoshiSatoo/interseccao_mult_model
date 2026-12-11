@@ -1,0 +1,7 @@
+version: data_v2
+image_size: 224                  # entrada dos pesos ImageNet das quatro redes
+mean: [0.485, 0.456, 0.406]      # estatisticas do ImageNet (pre-treino)
+std: [0.229, 0.224, 0.225]
+batch_size: 32                   # mesmo do notebook original
+n_threads: 8                     # leitura na criacao do cache; servidor compartilhado
+cache_dir: data/cache_224

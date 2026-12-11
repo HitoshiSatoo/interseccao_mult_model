@@ -1,0 +1,6 @@
+version: eval_v1
+train_config: configs/train_v2.yaml
+n_boot: 10000        # reamostragens de grupos
+alpha: 0.05          # intervalos de 95%
+seed: 42
+output_dir: outputs/eval_v1

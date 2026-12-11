@@ -1,0 +1,10 @@
+version: train_v2
+models: [resnet18, vgg16, densenet121, efficientnet_b0]
+lr: 0.0001            # mesmo do notebook original (Adam)
+max_epochs: 10        # mesmo do notebook original
+seed: 42
+monitor: val_loss     # acuracia satura em ~100% e empata; a perda ainda separa epocas
+pretrained: true
+data_config: configs/data_v2.yaml
+split_config: configs/split_v1.yaml
+output_dir: outputs/train_v2

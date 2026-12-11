@@ -1,0 +1,5 @@
+version: seeds_v1
+base_train_config: configs/train_v3.yaml   # rodada ja feita (semente 42)
+base_eval_config: configs/eval_v2.yaml
+extra_seeds: [43, 44]                      # so a semente do treino muda; os folders ficam iguais
+output_dir: outputs/seeds_v1

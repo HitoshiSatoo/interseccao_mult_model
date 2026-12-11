@@ -1,0 +1,12 @@
+torch
+torchvision
+pytorch-lightning
+numpy
+pandas
+scikit-learn
+opencv-python-headless
+pillow
+matplotlib
+pyyaml
+tqdm
+kagglehub

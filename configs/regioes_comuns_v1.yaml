@@ -1,0 +1,7 @@
+version: regioes_comuns_v1
+regions_config: configs/seeds_regioes_v1.yaml
+tumor_classes: [lung_aca, lung_scc]    # classes em que a regiao comum importa
+example_quantiles: [0.25, 0.5, 0.75]   # exemplos: quantis da area comum, entre as imagens que a tem
+overlay_alpha: 0.6
+dpi: 300
+output_dir: outputs/seeds_regioes_v1/comum

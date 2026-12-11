@@ -1,0 +1,6 @@
+version: seeds_regioes_v1
+seeds_config: configs/seeds_v1.yaml          # sementes extras (43 e 44)
+base_gradcam_config: configs/gradcam_v1.yaml # semente 42, mapas ja extraidos
+base_overlap_config: configs/overlap_v1.yaml # limiar, bootstrap e resumo da semente 42
+output_dir: outputs/seeds_regioes_v1
+figure_dpi: 200

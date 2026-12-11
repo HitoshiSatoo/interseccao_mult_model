@@ -1,0 +1,7 @@
+version: figuras_sementes_v2
+regions_config: configs/seeds_regioes_v1.yaml
+hist_bins: 20
+overlay_alpha: 0.6
+agreement_alpha: 1.0    # ultima coluna em cor solida, igual a da legenda
+dpi: 300
+output_dir: outputs/seeds_regioes_v1/figuras
